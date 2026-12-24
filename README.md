@@ -8,9 +8,9 @@ administrator rights.
 
 ## Install
 
-Run `SvgThumbnails-Setup-<version>.exe`. To build it, see
-[Build the installer](#build-the-installer). Needs 64-bit Windows 10 or 11 on
-an Intel or AMD processor.
+Download and run `SvgThumbnails-Setup-<version>.exe` from the
+[latest release](https://github.com/sreeharims98/svg-thumbnail-viewer/releases/latest).
+Needs 64-bit Windows 10 or 11 on an Intel or AMD processor.
 
 The installer is not digitally signed, so Windows may warn about it when it was
 downloaded. Choose **More info**, then **Run anyway**.
