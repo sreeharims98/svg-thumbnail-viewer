@@ -6,9 +6,16 @@ administrator rights.
 
 ![Sample thumbnails on light and dark backgrounds](samples/preview.png)
 
-Run these from this folder.
-
 ## Install
+
+Run `SvgThumbnails-Setup-<version>.exe`. To build it, see
+[Build the installer](#build-the-installer). Needs 64-bit Windows 10 or 11 on
+an Intel or AMD processor.
+
+The installer is not digitally signed, so Windows may warn about it when it was
+downloaded. Choose **More info**, then **Run anyway**.
+
+Or install from this folder without the setup program:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
@@ -26,6 +33,9 @@ powershell -ExecutionPolicy Bypass -File scripts\check-installed.ps1
 Every sample except `broken.svg` should report a thumbnail.
 
 ## Uninstall
+
+If you used the setup program, open **Settings > Apps > Installed apps** and
+uninstall **SVG Thumbnails**. If you used the script:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\uninstall.ps1
@@ -45,6 +55,17 @@ cargo run --release --example probe -- dist\svg_thumbnails.dll samples 160 sheet
 
 If the build fails because a path is too long, set `CARGO_TARGET_DIR` to a
 short folder and copy the DLL from there.
+
+## Build the installer
+
+Needs [Inno Setup 6](https://jrsoftware.org/isinfo.php)
+(`winget install JRSoftware.InnoSetup`). It packs the DLL that is in `dist`,
+and takes the version from `Cargo.toml`.
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\build-installer.ps1
+powershell -ExecutionPolicy Bypass -File scripts\test-installer.ps1
+```
 
 ## Limits
 
