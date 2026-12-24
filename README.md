@@ -52,3 +52,7 @@ short folder and copy the DLL from there.
   the normal icon.
 - Animations show as a still image. HTML embedded in an SVG is not drawn.
 - Links to other files or websites are ignored.
+
+## License
+
+[MIT](LICENSE)
