@@ -55,4 +55,7 @@ short folder and copy the DLL from there.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The DLL also contains open-source libraries, listed with their
+licenses in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). After changing
+dependencies or updating Rust, refresh that file with
+`python scripts/update-notices.py`.
